@@ -80,9 +80,7 @@ threat-emulation-library/
 │       └── mandiant-security-validation/
 │           └── virustotal-to-msv-file-library/  ← VT Enterprise → MSV File Library uploader
 ├── docs/                            ← Pipeline documentation
-├── CONTRIBUTING.md                  ← Conventions, standards, and contribution guidelines
-└── bas-platform-wrappers/           ← Shared platform resources
-    └── mandiant-security-validation/
+└── CONTRIBUTING.md                  ← Conventions, standards, and contribution guidelines
 ```
 
 ---
