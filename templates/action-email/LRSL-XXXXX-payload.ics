@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LR-SecLabs//BAS-Threat-Emulation//EN
+METHOD:REQUEST
+BEGIN:VEVENT
+DTSTART:YYYYMMDDTHHMMSSZ
+DTEND:YYYYMMDDTHHMMSSZ
+SUMMARY:[Meeting Title]
+DESCRIPTION:[Plain-text description. Embed test URL or other vector here as appropriate.]
+ORGANIZER:mailto:sender@bas-test.example.com
+ATTENDEE;RSVP=TRUE:mailto:target@bas-test.example.com
+UID:LRSL-XXXXX-bas@lr-seclabs
+DTSTAMP:YYYYMMDDTHHMMSSZ
+END:VEVENT
+END:VCALENDAR

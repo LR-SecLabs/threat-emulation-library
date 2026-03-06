@@ -1,0 +1,26 @@
+uid: LRSL-XXXXX
+id: TXXXX.XXX
+tactic: TAXXXX-tactic-name
+technique: TXXXX-technique-name
+sub_technique: TXXXX.XXX-sub-technique-name  # omit if not applicable
+
+title: "Action Title Here"
+action_type: email
+
+platform: m365                 # m365 | google-workspace | generic
+client: all                    # outlook-desktop | owa | new-outlook | all
+
+mitre_tags:
+  - TXXXX.XXX
+  - TAXXXX
+
+sensor_tags:
+  - seg                        # see PROJECT-KNOWLEDGE.md for full vocabulary + sub-tags
+
+threat_actor_tags: []
+
+custom_tags:
+  - LR-SecLabs
+
+status: draft
+version: 1.0.0

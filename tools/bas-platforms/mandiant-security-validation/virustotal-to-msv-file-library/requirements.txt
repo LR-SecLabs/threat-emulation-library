@@ -1,0 +1,31 @@
+# =============================================================================
+# requirements.txt — virustotal_to_msv_file_library.py
+# =============================================================================
+# Install into a Python 3.10+ virtual environment:
+#   python -m venv .venv
+#   .venv\Scripts\activate        # Windows
+#   source .venv/bin/activate     # macOS / Linux
+#   pip install -r requirements.txt
+# =============================================================================
+
+# VirusTotal Python client (vt-py)
+# Used for authenticated file downloads via VirusTotal Enterprise API.
+# https://github.com/VirusTotal/vt-py
+vt-py>=0.18.0
+
+# AES-encrypted ZIP support
+# Required to wrap downloaded samples in a password-protected archive.
+# Drop-in replacement for Python's built-in zipfile with AES encryption.
+pyzipper>=0.3.6
+
+# HTTP requests library
+# Used for all direct MSV Director API calls.
+requests>=2.31.0
+
+# Multipart form encoder
+# Required for streaming multipart file uploads to the MSV File Library endpoint.
+requests-toolbelt>=1.0.0
+
+# .env file loader
+# Reads MSV_DIRECTOR_HOST, MSV_API_KEY, VT_API_KEY, and VT_ZIP_PASSWORD from .env.
+python-dotenv>=1.0.0

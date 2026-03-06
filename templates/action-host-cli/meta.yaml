@@ -1,0 +1,26 @@
+uid: LRSL-XXXXX                # assign next sequential UID — update counter in PROJECT-KNOWLEDGE.md
+id: TXXXX.XXX                  # MITRE sub-technique; use TXXXX if no sub-technique
+tactic: TAXXXX-tactic-name
+technique: TXXXX-technique-name
+sub_technique: TXXXX.XXX-sub-technique-name  # omit entire line if not applicable
+
+title: "Action Title Here"
+action_type: host-cli
+
+os: windows                    # windows | linux | macos
+shell: powershell              # powershell | cmd | bash | python
+
+mitre_tags:
+  - TXXXX.XXX
+  - TAXXXX
+
+sensor_tags:
+  - edr                        # see PROJECT-KNOWLEDGE.md Sensor Tag Vocabulary for full list + sub-tags
+
+threat_actor_tags: []          # e.g. - APT29  |  omit entire block if not applicable
+
+custom_tags:
+  - LR-SecLabs                 # required default on every action — always present
+
+status: draft                  # draft | validated
+version: 1.0.0
