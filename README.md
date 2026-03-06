@@ -56,7 +56,7 @@ After enabling, long-path-aware file managers (Directory Opus, Double Commander,
 
 ```
 threat-emulation-library/
-├── content/                         ← All threat emulation actions
+├── content/                         ← Threat emulation actions (coming soon)
 │   └── [TA00XX-tactic]/
 │       └── [T00XX-technique]/
 │           └── [T00XX.XXX-sub-technique]/
@@ -75,10 +75,12 @@ threat-emulation-library/
 │   ├── action-email/
 │   ├── action-network/
 │   └── action-cloud/
-├── tools/                           ← Future: search.py, manifest generator
-├── docs/                            ← Future: pipeline documentation
-├── PROJECT-KNOWLEDGE.md             ← Pipeline conventions and standards reference
-├── PROJECT-KNOWLEDGE-CHANGELOG.md   ← History of pipeline convention changes
+├── tools/                           ← Automation scripts and utilities
+│   └── bas-platforms/
+│       └── mandiant-security-validation/
+│           └── virustotal-to-msv-file-library/  ← VT Enterprise → MSV File Library uploader
+├── docs/                            ← Pipeline documentation
+├── CONTRIBUTING.md                  ← Conventions, standards, and contribution guidelines
 └── bas-platform-wrappers/           ← Shared platform resources
     └── mandiant-security-validation/
 ```
@@ -104,11 +106,13 @@ Every action is assigned a unique identifier: `LRSL-XXXXX` (zero-padded 5-digit 
 
 ## Sensor Tags
 
-Actions declare which security controls they target via `sensor_tags` in `meta.yaml`. Tags follow a parent > sub-tag hierarchy (e.g., `seg`, `seg:proofpoint`, `cloud:aws`). See `PROJECT-KNOWLEDGE.md` for the full vocabulary.
+Actions declare which security controls they target via `sensor_tags` in `meta.yaml`. Tags follow a parent > sub-tag hierarchy (e.g., `seg`, `seg:proofpoint`, `cloud:aws`). See [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the full vocabulary.
 
 ---
 
 ## Current Content
+
+Content is under active development. Actions will appear here as they are validated and committed.
 
 | UID | Action | Type | Technique | Status |
 |---|---|---|---|---|
@@ -123,8 +127,8 @@ Actions declare which security controls they target via `sensor_tags` in `meta.y
 
 1. Browse `content/` by MITRE tactic and technique.
 2. Read the action's `README.md` for detection context and measurement guidance.
-3. Use `bas-platform-wrappers/mandiant-security-validation/` `final-action.md` for MSV setup — includes UI reference table and API payload block.
-4. For new actions, copy the appropriate template from `templates/` and follow the naming convention in `PROJECT-KNOWLEDGE.md`.
+3. Use `bas-platform-wrappers/mandiant-security-validation/final-action.md` for MSV setup — includes UI reference table and API payload block.
+4. For new actions, copy the appropriate template from `templates/` and follow the conventions in [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 
 ---
 
